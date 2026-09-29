@@ -1,5 +1,51 @@
 [
   {
+    "slug": "sprypoint-senior-sdet",
+    "company": "SpryPoint",
+    "title": "Senior SDET (Software Development Engineer in Test)",
+    "location": "Remote - Canada",
+    "date": "2026-09-29",
+    "source_url": "",
+    "status": "not_applied",
+    "response_status": null,
+    "updated_at": "",
+    "notes": "",
+    "password": "",
+    "files": [
+      "AVashista_resume.docx",
+      "AVashista_cover_letter.pdf",
+      "job_posting.md",
+      "fit_evaluation.md",
+      "cover_letter.yaml",
+      "resume.yaml",
+      "AVashista_cover_letter.docx",
+      "AVashista_resume.pdf"
+    ]
+  },
+  {
+    "slug": "ebizcharge-senior-qa-automation-engineer",
+    "company": "EBizCharge",
+    "title": "Senior QA Automation Engineer I (AP/ERP)",
+    "location": "Canada (Remote)",
+    "date": "2026-09-29",
+    "source_url": "",
+    "status": "not_applied",
+    "response_status": null,
+    "updated_at": "",
+    "notes": "",
+    "password": "",
+    "files": [
+      "AVashista_resume.docx",
+      "AVashista_cover_letter.pdf",
+      "job_posting.md",
+      "fit_evaluation.md",
+      "cover_letter.yaml",
+      "resume.yaml",
+      "AVashista_cover_letter.docx",
+      "AVashista_resume.pdf"
+    ]
+  },
+  {
     "slug": "iriscx-qa-automation-engineer",
     "company": "IrisCX",
     "title": "QA Automation Engineer",
@@ -52,9 +98,9 @@
     "location": "Canada (Remote)",
     "date": "2026-09-28",
     "source_url": "",
-    "status": "not_applied",
-    "response_status": null,
-    "updated_at": "",
+    "status": "applied",
+    "response_status": "no_answer",
+    "updated_at": "2026-09-28T18:41:39.582880Z",
     "notes": "",
     "password": "",
     "files": [
