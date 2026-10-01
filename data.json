@@ -1,5 +1,51 @@
 [
   {
+    "slug": "pearlfisher-group-senior-sdet",
+    "company": "Sr. Software Developer In Test (PropTech)",
+    "title": "Pearlfisher Group",
+    "location": "Vancouver, BC, Canada (Full-Time)",
+    "date": "2026-10-01",
+    "source_url": "https://pearlfishergroup.com/jobs/",
+    "status": "not_applied",
+    "response_status": null,
+    "updated_at": "",
+    "notes": "",
+    "password": "",
+    "files": [
+      "AVashista_resume.docx",
+      "AVashista_cover_letter.pdf",
+      "job_posting.md",
+      "fit_evaluation.md",
+      "cover_letter.yaml",
+      "resume.yaml",
+      "AVashista_cover_letter.docx",
+      "AVashista_resume.pdf"
+    ]
+  },
+  {
+    "slug": "cardata-qa-architect",
+    "company": "Cardata",
+    "title": "Cardata",
+    "location": "Canada - Remote",
+    "date": "2026-10-01",
+    "source_url": "https://job-boards.greenhouse.io/cardata/jobs/4422688009",
+    "status": "not_applied",
+    "response_status": null,
+    "updated_at": "",
+    "notes": "",
+    "password": "",
+    "files": [
+      "AVashista_resume.docx",
+      "AVashista_cover_letter.pdf",
+      "job_posting.md",
+      "fit_evaluation.md",
+      "cover_letter.yaml",
+      "resume.yaml",
+      "AVashista_cover_letter.docx",
+      "AVashista_resume.pdf"
+    ]
+  },
+  {
     "slug": "sprypoint-senior-sdet",
     "company": "SpryPoint",
     "title": "Senior SDET (Software Development Engineer in Test)",
@@ -959,10 +1005,13 @@
     "notes": "",
     "password": "jitmew-kusnod-0bYhgy",
     "files": [
+      "interview_intel.md",
       "interview_prep.html",
       "AVashista_resume.docx",
       "AVashista_cover_letter.pdf",
+      "special_interview_prep.md",
       "job_posting.md",
+      "special_interview_prep.html",
       "interview_prep.md",
       "fit_evaluation.md",
       "cover_letter.yaml",

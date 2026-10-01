@@ -590,21 +590,46 @@
          </a>`
       : '';
 
-    // Interview Prep & Quiz link if generated
+    // Interview Prep, Special Prep & Intel Dossier links if generated
     let prepLinkHtml = '';
     if (app.files) {
+      if (app.files.includes('special_interview_prep.html')) {
+        prepLinkHtml += `
+          <a href="/applications/${app.slug}/special_interview_prep.html" target="_blank" rel="noopener noreferrer" class="meta-link meta-link-prep meta-link-special-prep" title="Open Special Interview Prep & Quiz" style="background: rgba(245, 158, 11, 0.15); color: #fbbf24; border-color: rgba(245, 158, 11, 0.4);">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            🌟 Special Prep & Quiz
+          </a>
+        `;
+      } else if (app.files.includes('special_interview_prep.md')) {
+        prepLinkHtml += `
+          <a href="/applications/${app.slug}/special_interview_prep.md" target="_blank" rel="noopener noreferrer" class="meta-link meta-link-prep meta-link-special-prep" title="Open Special Interview Prep Guide" style="background: rgba(245, 158, 11, 0.15); color: #fbbf24; border-color: rgba(245, 158, 11, 0.4);">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            🌟 Special Prep (MD)
+          </a>
+        `;
+      }
+
       if (app.files.includes('interview_prep.html')) {
-        prepLinkHtml = `
+        prepLinkHtml += `
           <a href="/applications/${app.slug}/interview_prep.html" target="_blank" rel="noopener noreferrer" class="meta-link meta-link-prep" title="Open Interactive Interview Prep & Quiz">
             <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polygon points="12 6 12 12 16 14"></polygon></svg>
             ⚡ Prep & Quiz
           </a>
         `;
-      } else if (app.files.includes('interview_prep.md')) {
-        prepLinkHtml = `
+      } else if (app.files.includes('interview_prep.md') && !app.files.includes('special_interview_prep.html')) {
+        prepLinkHtml += `
           <a href="/applications/${app.slug}/interview_prep.md" target="_blank" rel="noopener noreferrer" class="meta-link meta-link-prep" title="Open Interview Prep Guide">
             <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
             🎯 Interview Prep (MD)
+          </a>
+        `;
+      }
+
+      if (app.files.includes('interview_intel.md')) {
+        prepLinkHtml += `
+          <a href="/applications/${app.slug}/interview_intel.md" target="_blank" rel="noopener noreferrer" class="meta-link meta-link-intel" title="Open Interview Intelligence Dossier" style="background: rgba(14, 165, 233, 0.15); color: #38bdf8; border-color: rgba(14, 165, 233, 0.4);">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+            🔍 Intel Dossier
           </a>
         `;
       }
