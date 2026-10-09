@@ -1,5 +1,28 @@
 [
   {
+    "slug": "geospectrum-ise-software-devops-and-testing-specialist",
+    "company": "GeoSpectrum Technologies Inc. / International Submarine Engineering (ISE) Ltd.",
+    "title": "GeoSpectrum Technologies Inc. / ISE",
+    "location": "Port Coquitlam, BC, Canada (On-site)",
+    "date": "2026-10-09",
+    "source_url": "https://ise.bc.ca/job-opportunities/",
+    "status": "not_applied",
+    "response_status": null,
+    "updated_at": "",
+    "notes": "",
+    "password": "",
+    "files": [
+      "AVashista_resume.docx",
+      "AVashista_cover_letter.pdf",
+      "job_posting.md",
+      "fit_evaluation.md",
+      "cover_letter.yaml",
+      "resume.yaml",
+      "AVashista_cover_letter.docx",
+      "AVashista_resume.pdf"
+    ]
+  },
+  {
     "slug": "fortinet-senior-software-dev-qa-fortiaigate",
     "company": "Fortinet",
     "title": "Fortinet",
