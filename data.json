@@ -1,5 +1,51 @@
 [
   {
+    "slug": "qa-engineer-contract-matt",
+    "company": "Matt",
+    "title": "QA Engineer (Contract)",
+    "location": "Remote / Flexible (Canada / Vancouver, BC)",
+    "date": "2026-10-26",
+    "source_url": "",
+    "status": "not_applied",
+    "response_status": null,
+    "updated_at": "",
+    "notes": "",
+    "password": "",
+    "files": [
+      "AVashista_resume.docx",
+      "AVashista_cover_letter.pdf",
+      "job_posting.md",
+      "fit_evaluation.md",
+      "cover_letter.yaml",
+      "resume.yaml",
+      "AVashista_cover_letter.docx",
+      "AVashista_resume.pdf"
+    ]
+  },
+  {
+    "slug": "later-senior-ai-automation-engineer",
+    "company": "Later",
+    "title": "Senior AI Automation Engineer",
+    "location": "Vancouver, British Columbia, Canada (Hybrid / Remote-friendly; HQ in Vancouver, BC)",
+    "date": "2026-10-26",
+    "source_url": "https://job-boards.greenhouse.io/later/jobs/8917544002",
+    "status": "not_applied",
+    "response_status": null,
+    "updated_at": "",
+    "notes": "",
+    "password": "",
+    "files": [
+      "AVashista_resume.docx",
+      "AVashista_cover_letter.pdf",
+      "job_posting.md",
+      "fit_evaluation.md",
+      "cover_letter.yaml",
+      "resume.yaml",
+      "AVashista_cover_letter.docx",
+      "AVashista_resume.pdf"
+    ]
+  },
+  {
     "slug": "bio-qa-engineer",
     "company": "Bio Protocol (bio.xyz)",
     "title": "QA Engineer",
