@@ -1,5 +1,51 @@
 [
   {
+    "slug": "trail-appliances-contract-si-systems",
+    "company": "S.i. Systems",
+    "title": "Trail Appliances Contract",
+    "location": "Vancouver / Richmond, BC (Hybrid / Remote-friendly Canada)",
+    "date": "2026-10-29",
+    "source_url": "",
+    "status": "not_applied",
+    "response_status": null,
+    "updated_at": "",
+    "notes": "",
+    "password": "",
+    "files": [
+      "AVashista_resume.docx",
+      "AVashista_cover_letter.pdf",
+      "job_posting.md",
+      "fit_evaluation.md",
+      "cover_letter.yaml",
+      "resume.yaml",
+      "AVashista_cover_letter.docx",
+      "AVashista_resume.pdf"
+    ]
+  },
+  {
+    "slug": "edc-senior-sqa-analyst-vancouver",
+    "company": "Export Development Canada (EDC)",
+    "title": "Sr. SQA Analyst (Ref: EN 707)",
+    "location": "Vancouver, BC (Vancouver Community Hub \u2014 Hybrid, 3 days onsite)",
+    "date": "2026-10-29",
+    "source_url": "https://www.edc.ca/en/careers",
+    "status": "not_applied",
+    "response_status": null,
+    "updated_at": "",
+    "notes": "",
+    "password": "",
+    "files": [
+      "AVashista_resume.docx",
+      "AVashista_cover_letter.pdf",
+      "job_posting.md",
+      "fit_evaluation.md",
+      "cover_letter.yaml",
+      "resume.yaml",
+      "AVashista_cover_letter.docx",
+      "AVashista_resume.pdf"
+    ]
+  },
+  {
     "slug": "qa-engineer-contract-matt",
     "company": "Matt",
     "title": "QA Engineer (Contract)",
