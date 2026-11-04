@@ -1,14 +1,81 @@
 [
   {
+    "slug": "dutch-qa-engineer",
+    "company": "Dutch",
+    "title": "QA Engineer",
+    "location": "Vancouver, BC / Remote Canada",
+    "date": "2026-11-04",
+    "source_url": "https://ca.indeed.com/viewjob?jk=45ec4f2a15138b5a",
+    "status": "not_applied",
+    "response_status": null,
+    "updated_at": "",
+    "notes": "",
+    "password": "",
+    "files": [
+      "AVashista_resume.docx",
+      "AVashista_cover_letter.pdf",
+      "job_posting.md",
+      "fit_evaluation.md",
+      "cover_letter.yaml",
+      "resume.yaml",
+      "AVashista_cover_letter.docx",
+      "AVashista_resume.pdf"
+    ]
+  },
+  {
+    "slug": "autodesk-senior-sdet-engineer",
+    "company": "Autodesk",
+    "title": "Senior SDET Engineer (Autodesk Construction Cloud - ACC)",
+    "location": "Vancouver, BC",
+    "date": "2026-11-04",
+    "source_url": "https://www.autodesk.com/company/careers",
+    "status": "did_not_apply",
+    "response_status": null,
+    "updated_at": "2026-09-14T20:18:26.749637Z",
+    "notes": "",
+    "password": "",
+    "files": [
+      "job_posting.md",
+      "resume.docx",
+      "fit_evaluation.md",
+      "cover_letter.yaml",
+      "resume.yaml",
+      "cover_letter.docx"
+    ]
+  },
+  {
+    "slug": "bankjoy-quality-assurance-analyst",
+    "company": "Bankjoy",
+    "title": "Quality Assurance Analyst",
+    "location": "Canada",
+    "date": "2026-11-03",
+    "source_url": "https://jobs.ashbyhq.com/bankjoy/222bf32a-8344-453d-9358-f39243040e4d",
+    "status": "did_not_apply",
+    "response_status": null,
+    "updated_at": "2026-09-17T17:17:34.442301Z",
+    "notes": "",
+    "password": "",
+    "files": [
+      "AVashista_resume.docx",
+      "AVashista_cover_letter.pdf",
+      "job_posting.md",
+      "fit_evaluation.md",
+      "cover_letter.yaml",
+      "resume.yaml",
+      "AVashista_cover_letter.docx",
+      "AVashista_resume.pdf"
+    ]
+  },
+  {
     "slug": "trail-appliances-contract-si-systems",
     "company": "S.i. Systems",
     "title": "Trail Appliances Contract",
     "location": "Vancouver / Richmond, BC (Hybrid / Remote-friendly Canada)",
     "date": "2026-10-29",
     "source_url": "",
-    "status": "not_applied",
-    "response_status": null,
-    "updated_at": "",
+    "status": "applied",
+    "response_status": "no_answer",
+    "updated_at": "2026-10-29T17:25:17.895791Z",
     "notes": "",
     "password": "",
     "files": [
@@ -29,9 +96,9 @@
     "location": "Vancouver, BC (Vancouver Community Hub \u2014 Hybrid, 3 days onsite)",
     "date": "2026-10-29",
     "source_url": "https://www.edc.ca/en/careers",
-    "status": "not_applied",
-    "response_status": null,
-    "updated_at": "",
+    "status": "applied",
+    "response_status": "no_answer",
+    "updated_at": "2026-10-29T17:32:59.126713Z",
     "notes": "",
     "password": "",
     "files": [
@@ -52,9 +119,9 @@
     "location": "Remote / Flexible (Canada / Vancouver, BC)",
     "date": "2026-10-26",
     "source_url": "",
-    "status": "not_applied",
-    "response_status": null,
-    "updated_at": "",
+    "status": "applied",
+    "response_status": "no_answer",
+    "updated_at": "2026-10-29T17:25:21.866067Z",
     "notes": "",
     "password": "",
     "files": [
@@ -1361,29 +1428,6 @@
     ]
   },
   {
-    "slug": "bankjoy-quality-assurance-analyst",
-    "company": "Bankjoy",
-    "title": "Quality Assurance Analyst",
-    "location": "Remote (Canada / USA)",
-    "date": "2026-09-16",
-    "source_url": "https://jobs.ashbyhq.com/bankjoy/222bf32a-8344-453d-9358-f39243040e4d",
-    "status": "did_not_apply",
-    "response_status": null,
-    "updated_at": "2026-09-17T17:17:34.442301Z",
-    "notes": "",
-    "password": "",
-    "files": [
-      "AVashista_resume.docx",
-      "AVashista_cover_letter.pdf",
-      "job_posting.md",
-      "fit_evaluation.md",
-      "cover_letter.yaml",
-      "resume.yaml",
-      "AVashista_cover_letter.docx",
-      "AVashista_resume.pdf"
-    ]
-  },
-  {
     "slug": "si-systems-senior-qa-automation-developer",
     "company": "S.i. Systems (for Public Sector Client \u2014 Ref: GOAPRDJP00000976)",
     "title": "S.i. Systems",
@@ -2662,27 +2706,6 @@
     "files": [
       "job_posting.md",
       "resume.docx",
-      "cover_letter.yaml",
-      "resume.yaml",
-      "cover_letter.docx"
-    ]
-  },
-  {
-    "slug": "autodesk-senior-sdet-engineer",
-    "company": "Autodesk",
-    "title": "Senior SDET Engineer (Autodesk Construction Cloud - ACC)",
-    "location": "Vancouver, BC",
-    "date": "2026-09-02",
-    "source_url": "https://www.autodesk.com/company/careers",
-    "status": "did_not_apply",
-    "response_status": null,
-    "updated_at": "2026-09-14T20:18:26.749637Z",
-    "notes": "",
-    "password": "",
-    "files": [
-      "job_posting.md",
-      "resume.docx",
-      "fit_evaluation.md",
       "cover_letter.yaml",
       "resume.yaml",
       "cover_letter.docx"
