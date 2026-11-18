@@ -1,5 +1,173 @@
 [
   {
+    "slug": "singularity-6-senior-qa-analyst-temp",
+    "company": "Singularity 6",
+    "title": "Senior QA Analyst (Temp)",
+    "location": "Vancouver, BC / Remote Canada",
+    "date": "2026-11-18",
+    "source_url": "https://ca.indeed.com/viewjob?jk=f07d8fc0daca4b7f",
+    "status": "not_applied",
+    "response_status": null,
+    "updated_at": "",
+    "notes": "",
+    "password": "",
+    "files": [
+      "job_posting.md"
+    ]
+  },
+  {
+    "slug": "planitroi-llc-gtm-engineer-ai-b2b-lead-generation-automation",
+    "company": "PlanITROI LLC",
+    "title": "GTM Engineer- AI B2B Lead Generation & Automation",
+    "location": "Vancouver, BC / Remote Canada",
+    "date": "2026-11-18",
+    "source_url": "https://ca.indeed.com/viewjob?jk=703e5ab8f072f592",
+    "status": "not_applied",
+    "response_status": null,
+    "updated_at": "",
+    "notes": "",
+    "password": "",
+    "files": [
+      "job_posting.md"
+    ]
+  },
+  {
+    "slug": "optum-principle-quality-engineer",
+    "company": "Optum",
+    "title": "Principle Quality Engineer",
+    "location": "Vancouver, BC / Remote Canada",
+    "date": "2026-11-18",
+    "source_url": "https://ca.indeed.com/viewjob?jk=5f7c01115d0e904a",
+    "status": "not_applied",
+    "response_status": null,
+    "updated_at": "",
+    "notes": "",
+    "password": "",
+    "files": [
+      "job_posting.md"
+    ]
+  },
+  {
+    "slug": "motorola-solutions-senior-qa-automation-engineer",
+    "company": "Motorola Solutions",
+    "title": "Senior QA Automation Engineer",
+    "location": "Vancouver, BC / Remote Canada",
+    "date": "2026-11-18",
+    "source_url": "https://ca.indeed.com/viewjob?jk=0dc48b96adc14f78",
+    "status": "not_applied",
+    "response_status": null,
+    "updated_at": "",
+    "notes": "",
+    "password": "",
+    "files": [
+      "AVashista_resume.docx",
+      "AVashista_cover_letter.pdf",
+      "job_posting.md",
+      "fit_evaluation.md",
+      "cover_letter.yaml",
+      "resume.yaml",
+      "AVashista_cover_letter.docx",
+      "AVashista_resume.pdf"
+    ]
+  },
+  {
+    "slug": "global-relay-co-op-software-development-engineer-in-test-sdet",
+    "company": "Global Relay",
+    "title": "Co-op Software Development Engineer in Test (SDET)",
+    "location": "Vancouver, BC / Remote Canada",
+    "date": "2026-11-18",
+    "source_url": "https://ca.indeed.com/viewjob?jk=16acb6938bc11dac",
+    "status": "not_applied",
+    "response_status": null,
+    "updated_at": "",
+    "notes": "",
+    "password": "",
+    "files": [
+      "job_posting.md"
+    ]
+  },
+  {
+    "slug": "electronic-arts-qa-lead-tester",
+    "company": "Electronic Arts",
+    "title": "QA Lead Tester",
+    "location": "Vancouver, BC / Remote Canada",
+    "date": "2026-11-18",
+    "source_url": "https://ca.indeed.com/viewjob?jk=890f7c13be9f768c",
+    "status": "not_applied",
+    "response_status": null,
+    "updated_at": "",
+    "notes": "",
+    "password": "",
+    "files": [
+      "job_posting.md"
+    ]
+  },
+  {
+    "slug": "doxim-qa-analyst-8-month-hourly-contract",
+    "company": "Doxim",
+    "title": "QA Analyst (8-month hourly contract)",
+    "location": "Vancouver, BC / Remote Canada",
+    "date": "2026-11-18",
+    "source_url": "https://ca.indeed.com/viewjob?jk=4ca23bbd4c447cd8",
+    "status": "not_applied",
+    "response_status": null,
+    "updated_at": "",
+    "notes": "",
+    "password": "",
+    "files": [
+      "job_posting.md"
+    ]
+  },
+  {
+    "slug": "bcaa-senior-qa-automation-engineer-salesforce",
+    "company": "BCAA",
+    "title": "Senior QA Automation Engineer, Salesforce",
+    "location": "Vancouver, BC / Remote Canada",
+    "date": "2026-11-18",
+    "source_url": "https://ca.indeed.com/viewjob?jk=4d7eec02258d1a45",
+    "status": "not_applied",
+    "response_status": null,
+    "updated_at": "",
+    "notes": "",
+    "password": "",
+    "files": [
+      "AVashista_resume.docx",
+      "AVashista_cover_letter.pdf",
+      "job_posting.md",
+      "fit_evaluation.md",
+      "cover_letter.yaml",
+      "resume.yaml",
+      "AVashista_cover_letter.docx",
+      "AVashista_resume.pdf"
+    ]
+  },
+  {
+    "slug": "trail-appliances-contract-si-systems",
+    "company": "S.i. Systems",
+    "title": "Trail Appliances Contract",
+    "location": "Vancouver / Richmond, BC (Hybrid / Remote-friendly Canada)",
+    "date": "2026-11-13",
+    "source_url": "",
+    "status": "applied",
+    "response_status": "no_answer",
+    "updated_at": "2026-10-29T17:25:17.895791Z",
+    "notes": "",
+    "password": "",
+    "files": [
+      "interview_intel.md",
+      "AVashista_resume.docx",
+      "AVashista_cover_letter.pdf",
+      "special_interview_prep.md",
+      "job_posting.md",
+      "special_interview_prep.html",
+      "fit_evaluation.md",
+      "cover_letter.yaml",
+      "resume.yaml",
+      "AVashista_cover_letter.docx",
+      "AVashista_resume.pdf"
+    ]
+  },
+  {
     "slug": "dutch-qa-engineer",
     "company": "Dutch",
     "title": "QA Engineer",
@@ -53,29 +221,6 @@
     "status": "did_not_apply",
     "response_status": null,
     "updated_at": "2026-09-17T17:17:34.442301Z",
-    "notes": "",
-    "password": "",
-    "files": [
-      "AVashista_resume.docx",
-      "AVashista_cover_letter.pdf",
-      "job_posting.md",
-      "fit_evaluation.md",
-      "cover_letter.yaml",
-      "resume.yaml",
-      "AVashista_cover_letter.docx",
-      "AVashista_resume.pdf"
-    ]
-  },
-  {
-    "slug": "trail-appliances-contract-si-systems",
-    "company": "S.i. Systems",
-    "title": "Trail Appliances Contract",
-    "location": "Vancouver / Richmond, BC (Hybrid / Remote-friendly Canada)",
-    "date": "2026-10-29",
-    "source_url": "",
-    "status": "applied",
-    "response_status": "no_answer",
-    "updated_at": "2026-10-29T17:25:17.895791Z",
     "notes": "",
     "password": "",
     "files": [
