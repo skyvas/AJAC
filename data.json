@@ -1,5 +1,275 @@
 [
   {
+    "slug": "veeva-systems-qa-engineer",
+    "company": "Veeva Systems",
+    "title": "QA Engineer",
+    "location": "Vancouver, BC / Remote Canada",
+    "date": "2026-11-24",
+    "source_url": "https://ca.indeed.com/viewjob?jk=1d6efde2672915fe",
+    "status": "not_applied",
+    "response_status": null,
+    "updated_at": "",
+    "notes": "",
+    "password": "",
+    "files": [
+      "job_posting.md"
+    ]
+  },
+  {
+    "slug": "veeva-systems-senior-qa-engineer",
+    "company": "Veeva Systems",
+    "title": "Senior QA Engineer",
+    "location": "Vancouver, BC / Remote Canada",
+    "date": "2026-11-24",
+    "source_url": "https://ca.indeed.com/viewjob?jk=d968bcb52601b3f2",
+    "status": "not_applied",
+    "response_status": null,
+    "updated_at": "",
+    "notes": "",
+    "password": "",
+    "files": [
+      "job_posting.md"
+    ]
+  },
+  {
+    "slug": "veeva-systems-senior-quality-engineer",
+    "company": "Veeva Systems",
+    "title": "Senior Quality Engineer",
+    "location": "Vancouver, BC / Remote Canada",
+    "date": "2026-11-24",
+    "source_url": "https://ca.indeed.com/viewjob?jk=128e5814ea6ef17c",
+    "status": "not_applied",
+    "response_status": null,
+    "updated_at": "",
+    "notes": "",
+    "password": "",
+    "files": [
+      "job_posting.md"
+    ]
+  },
+  {
+    "slug": "relq-technologies-llc-qa-automation-engineer-canada",
+    "company": "RELQ TECHNOLOGIES LLC",
+    "title": "QA Automation Engineer -Canada",
+    "location": "Vancouver, BC / Remote Canada",
+    "date": "2026-11-24",
+    "source_url": "https://ca.indeed.com/viewjob?jk=d54038d021147146",
+    "status": "not_applied",
+    "response_status": null,
+    "updated_at": "",
+    "notes": "",
+    "password": "",
+    "files": [
+      "job_posting.md"
+    ]
+  },
+  {
+    "slug": "lynx-software-technologies-inc-software-quality-assurance-engineer",
+    "company": "Lynx Software Technologies, Inc.",
+    "title": "Software Quality Assurance Engineer",
+    "location": "Vancouver, BC / Remote Canada",
+    "date": "2026-11-24",
+    "source_url": "https://ca.indeed.com/viewjob?jk=ff51f10bb517426b",
+    "status": "not_applied",
+    "response_status": null,
+    "updated_at": "",
+    "notes": "",
+    "password": "",
+    "files": [
+      "job_posting.md"
+    ]
+  },
+  {
+    "slug": "ltm-automation-tester",
+    "company": "LTM",
+    "title": "Automation Tester",
+    "location": "Vancouver, BC / Remote Canada",
+    "date": "2026-11-24",
+    "source_url": "https://ca.indeed.com/viewjob?jk=188e7b923811ca4e",
+    "status": "not_applied",
+    "response_status": null,
+    "updated_at": "",
+    "notes": "",
+    "password": "",
+    "files": [
+      "job_posting.md"
+    ]
+  },
+  {
+    "slug": "ltm-qa-engineer-remote",
+    "company": "LTM",
+    "title": "QA Engineer (Remote)",
+    "location": "Vancouver, BC / Remote Canada",
+    "date": "2026-11-24",
+    "source_url": "https://ca.indeed.com/viewjob?jk=370663afe6a9b7ff",
+    "status": "not_applied",
+    "response_status": null,
+    "updated_at": "",
+    "notes": "",
+    "password": "",
+    "files": [
+      "job_posting.md"
+    ]
+  },
+  {
+    "slug": "jonas-software-qa-engineer",
+    "company": "Jonas Software",
+    "title": "QA Engineer",
+    "location": "Vancouver, BC / Remote Canada",
+    "date": "2026-11-24",
+    "source_url": "https://ca.indeed.com/viewjob?jk=ba18c8f28cd59ba7",
+    "status": "not_applied",
+    "response_status": null,
+    "updated_at": "",
+    "notes": "",
+    "password": "",
+    "files": [
+      "AVashista_resume.docx",
+      "AVashista_cover_letter.pdf",
+      "job_posting.md",
+      "fit_evaluation.md",
+      "cover_letter.yaml",
+      "resume.yaml",
+      "AVashista_cover_letter.docx",
+      "AVashista_resume.pdf"
+    ]
+  },
+  {
+    "slug": "hcltech-senior-tester",
+    "company": "HCLTech",
+    "title": "Senior Tester",
+    "location": "Vancouver, BC / Remote Canada",
+    "date": "2026-11-24",
+    "source_url": "https://ca.indeed.com/viewjob?jk=519c5380d42d285f",
+    "status": "not_applied",
+    "response_status": null,
+    "updated_at": "",
+    "notes": "",
+    "password": "",
+    "files": [
+      "job_posting.md"
+    ]
+  },
+  {
+    "slug": "electronic-arts-senior-software-engineer",
+    "company": "Electronic Arts",
+    "title": "Senior Software Engineer",
+    "location": "Vancouver, BC / Remote Canada",
+    "date": "2026-11-24",
+    "source_url": "https://ca.indeed.com/viewjob?jk=b35d5130b32e746e",
+    "status": "not_applied",
+    "response_status": null,
+    "updated_at": "",
+    "notes": "",
+    "password": "",
+    "files": [
+      "job_posting.md"
+    ]
+  },
+  {
+    "slug": "electronic-arts-software-engineer-ii",
+    "company": "Electronic Arts",
+    "title": "Software Engineer II",
+    "location": "Vancouver, BC / Remote Canada",
+    "date": "2026-11-24",
+    "source_url": "https://ca.indeed.com/viewjob?jk=3006666a1b0f6914",
+    "status": "not_applied",
+    "response_status": null,
+    "updated_at": "",
+    "notes": "",
+    "password": "",
+    "files": [
+      "job_posting.md"
+    ]
+  },
+  {
+    "slug": "chainxy-solutions-inc-software-engineer",
+    "company": "ChainXY Solutions Inc.",
+    "title": "Software Engineer",
+    "location": "Vancouver, BC, CA",
+    "date": "2026-11-24",
+    "source_url": "https://ca.indeed.com/viewjob?jk=6b255a8e1a50fd3d",
+    "status": "not_applied",
+    "response_status": null,
+    "updated_at": "",
+    "notes": "",
+    "password": "",
+    "files": [
+      "job_posting.md"
+    ]
+  },
+  {
+    "slug": "apple-software-development-engineer-in-test-creativity-apps-sdet",
+    "company": "Apple",
+    "title": "Software Development Engineer in Test, Creativity Apps (SDET)",
+    "location": "Vancouver, BC / Remote Canada",
+    "date": "2026-11-24",
+    "source_url": "https://ca.indeed.com/viewjob?jk=eca4df4c324b5686",
+    "status": "not_applied",
+    "response_status": null,
+    "updated_at": "",
+    "notes": "",
+    "password": "",
+    "files": [
+      "job_posting.md"
+    ]
+  },
+  {
+    "slug": "airadar-inc-software-engineer-test-infrastructure",
+    "company": "aiRadar Inc.",
+    "title": "Software Engineer, Test Infrastructure",
+    "location": "Vancouver, BC / Remote Canada",
+    "date": "2026-11-24",
+    "source_url": "https://ca.indeed.com/viewjob?jk=5e672282ed6f3bbd",
+    "status": "not_applied",
+    "response_status": null,
+    "updated_at": "",
+    "notes": "",
+    "password": "",
+    "files": [
+      "job_posting.md"
+    ]
+  },
+  {
+    "slug": "360training-qa-automation-engineer",
+    "company": "360training",
+    "title": "QA Automation Engineer",
+    "location": "Vancouver, BC / Remote Canada",
+    "date": "2026-11-24",
+    "source_url": "https://ca.indeed.com/viewjob?jk=3eba9c0d14bd29a2",
+    "status": "not_applied",
+    "response_status": null,
+    "updated_at": "",
+    "notes": "",
+    "password": "",
+    "files": [
+      "AVashista_resume.docx",
+      "AVashista_cover_letter.pdf",
+      "job_posting.md",
+      "fit_evaluation.md",
+      "cover_letter.yaml",
+      "resume.yaml",
+      "AVashista_cover_letter.docx",
+      "AVashista_resume.pdf"
+    ]
+  },
+  {
+    "slug": "1valet-junior-qa-engineer",
+    "company": "1Valet",
+    "title": "Junior QA Engineer",
+    "location": "Vancouver, BC / Remote Canada",
+    "date": "2026-11-24",
+    "source_url": "https://ca.indeed.com/viewjob?jk=c1e6c5af974ea250",
+    "status": "not_applied",
+    "response_status": null,
+    "updated_at": "",
+    "notes": "",
+    "password": "",
+    "files": [
+      "job_posting.md"
+    ]
+  },
+  {
     "slug": "brickred-systems-senior-qa-engineer",
     "company": "BrickRed Systems Inc.",
     "title": "Senior QA Engineer",
@@ -45,9 +315,9 @@
     "location": "Vancouver, BC / Remote Canada",
     "date": "2026-11-18",
     "source_url": "https://ca.indeed.com/viewjob?jk=703e5ab8f072f592",
-    "status": "not_applied",
+    "status": "did_not_apply",
     "response_status": null,
-    "updated_at": "",
+    "updated_at": "2026-11-19T19:00:41.920776Z",
     "notes": "",
     "password": "",
     "files": [
