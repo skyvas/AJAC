@@ -551,9 +551,9 @@
     "location": "Vancouver, BC (Hybrid, 2\u20133 days/week)",
     "date": "2026-11-28",
     "source_url": "https://www.linkedin.com/jobs/view/4494764708/",
-    "status": "not_applied",
-    "response_status": null,
-    "updated_at": "",
+    "status": "applied",
+    "response_status": "no_answer",
+    "updated_at": "2026-11-28T21:41:51.204429Z",
     "notes": "",
     "password": "",
     "files": [
@@ -597,8 +597,14 @@
     "notes": "",
     "password": "",
     "files": [
+      "AVashista_resume.docx",
+      "AVashista_cover_letter.pdf",
       "job_posting.md",
-      "fit_evaluation.md"
+      "fit_evaluation.md",
+      "cover_letter.yaml",
+      "resume.yaml",
+      "AVashista_cover_letter.docx",
+      "AVashista_resume.pdf"
     ]
   },
   {
@@ -608,9 +614,9 @@
     "location": "Remote - Canada",
     "date": "2026-11-28",
     "source_url": "https://aequilibrium.applytojob.com/apply/z7v32laRub/Senior-Software-Development-Engineer-In-Test-SDET-Digital-Banking",
-    "status": "not_applied",
-    "response_status": null,
-    "updated_at": "",
+    "status": "applied",
+    "response_status": "no_answer",
+    "updated_at": "2026-11-28T21:37:05.636476Z",
     "notes": "",
     "password": "",
     "files": [
